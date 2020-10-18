@@ -24,7 +24,7 @@ MinGW / Cygwin etc are not supported.
 1. Install all the tools, plugins, etc
 1. Clone the repo to a local directory, henceforth referred to as `.`
 1. [Optional] Install SFML through your package manager, or extract the latest zip (VS2017 x64 for Windows) to a directory somewhere, and rename the root directory to `sfml`, say, `./ext/sfml`
-  1. The repo's CMake script now downloads and sets up SFML by default on Windows and Linux
+    1. The repo's CMake script now downloads and sets up SFML by default on Windows and Linux
 1. Configure and generate a build directory for the project using CMake: `cmake . -B out/debug -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_EXPORT_COMPILE_COMMANDS=1`
 1. [Optional] If CMake complains about SFML not being found, also pass `-DSFML_DIR=./ext/sfml/lib/cmake/SFML`; for any other errors ask for help
 1. If generation is successful, create a symlink in `.` to `./out/debug/compile_commands.json`
